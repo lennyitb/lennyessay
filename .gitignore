@@ -1,0 +1,15 @@
+# LaTeX build output
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.pdf
+.DS_Store
+
+# The template ships its PDF
+!template/essay.pdf
+
+# Editor settings
+.vscode/
